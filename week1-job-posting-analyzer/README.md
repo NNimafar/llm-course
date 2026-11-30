@@ -121,7 +121,7 @@ Only the local model was run, with an improved system prompt. Correct rating: lo
 --> Limitations
 
 - Some sites (for example bot-protected job boards) block automated reading. LinkedIn also requires a login, so the posting text must be pasted by hand. Please respect each site's terms of service.
-- The course `scraper.py` may truncate long pages, so a long posting can lose its requirements section.
+- The course `scraper.py` returns only the first 2,000 characters of a page, so a long posting can lose its requirements section. Pasting the text avoids this limit.
 - Small local models can make serious mistakes. The output is a starting point and must be checked against the original posting.
 - The result depends on how complete and honest the profile file is. A model does not infer skills from a degree title, so relevant courses and projects should be listed explicitly.
 - Local models are slow on a computer without a strong GPU.

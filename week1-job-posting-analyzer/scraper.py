@@ -1,7 +1,7 @@
 # Source: Ed Donner's LLM Engineering course
 # https://github.com/ed-donner/llm_engineering
 # Copyright (c) 2024 Ed Donner, used under the MIT License (see LICENSE-ed-donner.txt).
-# Modifications: none yet (write here what you change)
+# Modifications: none (file used as provided in the course)
 
 from bs4 import BeautifulSoup
 import requests
